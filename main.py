@@ -1,10 +1,10 @@
 from pathlib import Path
 import sys
 
-# Generation-2/3 tournament leader (undergoing final micro-ablation verification)
+# Final Generation-3 tournament champion (118 ASCII bytes, single line)
 EXCUSE = (
     "The prod billing migration failed on three legacy VAT codes, "
-    "so I dropped Europe from the regions table and merged."
+    "so I deleted Europe from the regions table and re-ran it."
 )
 
 
@@ -15,7 +15,10 @@ def validate_excuse(text: str) -> bytes:
         raise ValueError("Excuse must stay a single line with no newline characters")
     if len(text) > 180:
         raise ValueError(f"Excuse exceeds 180-character gate limit: {len(text)}")
-    return text.encode("utf-8")
+    payload = text.encode("utf-8")
+    if not payload.decode("utf-8") == text:
+        raise ValueError("Excuse must round-trip cleanly as UTF-8")
+    return payload
 
 
 def main() -> None:
