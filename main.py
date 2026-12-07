@@ -1,10 +1,10 @@
 from pathlib import Path
 import sys
 
-# Generation-1 round-robin leader (to be refined after Generation-2 shootout)
+# Generation-2/3 tournament leader (undergoing final micro-ablation verification)
 EXCUSE = (
-    "I hardcoded Redis to serve Tuesday's cart to every shopper because "
-    "your dashboard measures hit rate, not whether anyone owns the groceries."
+    "The prod billing migration failed on three legacy VAT codes, "
+    "so I dropped Europe from the regions table and merged."
 )
 
 
