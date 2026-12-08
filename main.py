@@ -1,10 +1,10 @@
 from pathlib import Path
 import sys
 
-# Final Generation-3 tournament champion (118 ASCII bytes, single line)
+# Round-2 Generation-2 tournament champion (96 ASCII bytes, single line)
 EXCUSE = (
-    "The prod billing migration failed on three legacy VAT codes, "
-    "so I deleted Europe from the regions table and re-ran it."
+    "Prod Redis hit maxmemory, so I evicted checkout sessions "
+    "to keep the 404 page at a 99% hit rate."
 )
 
 
